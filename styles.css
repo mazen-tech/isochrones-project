@@ -1,0 +1,24 @@
+body {
+margin: 0;
+display: flex;
+}
+
+
+#map {
+flex: 1;
+height: 100vh;
+}
+
+
+.context-menu {
+position: absolute;
+background: white;
+border: 1px solid #ccc;
+padding: 6px;
+z-index: 10000;
+}
+
+
+.context-menu button {
+cursor: pointer;
+}
